@@ -12,7 +12,7 @@ public class ErstelleBergsteiger{
             LaengeAusgabe--;
         }
 
-        System.out.print( (int)((Math.random()*15)+1) + " }");
+        System.out.print( (int)((Math.random()*15)+1) + " };");
 
     }
 
